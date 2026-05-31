@@ -1,0 +1,12 @@
+{
+  "name": "swite-plugin-vue",
+  "version": "0.1.0",
+  "description": "Vue 3 SFC support for the Swite build tool — transforms .vue files via @vue/compiler-sfc",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "keywords": ["swite", "vue", "vue3", "build-tool", "plugin", "sfc"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/kibologic/swite-plugin-vue.git" },
+  "peerDependencies": { "@kibologic/swite": ">=0.2.0", "vue": ">=3.0.0", "@vue/compiler-sfc": ">=3.0.0" }
+}
